@@ -1,0 +1,3 @@
+# BugFreeMeme
+
+A vcpkg registry.

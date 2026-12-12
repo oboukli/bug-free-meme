@@ -1,0 +1,19 @@
+{
+  "name": "forfun-dsa",
+  "version": "0.1.0",
+  "description": "Algorithms and data structures for C and C++",
+  "homepage": "https://github.com/oboukli/misc-problem-solutions",
+  "license": "MIT",
+  "dependencies": [
+    "mimalloc",
+    "ms-gsl",
+    {
+      "name": "vcpkg-cmake",
+      "host": true
+    },
+    {
+      "name": "vcpkg-cmake-config",
+      "host": true
+    }
+  ]
+}
